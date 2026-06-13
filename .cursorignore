@@ -1,0 +1,14 @@
+﻿# Ignore large dependency trees from Cursor's codebase indexing
+node_modules/
+
+# ChromaDB local data
+chroma-data/
+chromadb-data/
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/

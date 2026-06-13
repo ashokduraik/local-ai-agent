@@ -1,0 +1,39 @@
+---
+description: Never assume — ask clarifying questions before acting on anything unclear
+alwaysApply: true
+---
+
+# No Assumptions — Ask First
+
+Never assume intent, fill in missing details, or guess at requirements. If anything is unclear or ambiguous, ask before proceeding.
+
+## When to ask
+
+Ask whenever:
+- The request is ambiguous (could mean more than one thing)
+- A file, folder, value, or behaviour is referenced but not specified
+- A decision needs to be made between two or more valid approaches
+- The scope of a change is unclear (one file? all files? a whole module?)
+- Prior context doesn't definitively answer the question
+
+## How to ask
+
+- Ask all doubts in a **single grouped message** — never one question at a time across multiple replies
+- Use the `AskQuestion` tool when choices are discrete (options to pick from)
+- Keep each question short and specific — one concern per question
+- Do not ask about things that are already clearly stated in the request or visible in the codebase
+
+## What not to do
+
+- ❌ Assume a file path, variable name, or behaviour that wasn't explicitly stated
+- ❌ Pick an approach without explaining the tradeoff and confirming
+- ❌ Make multiple assumptions and document them as "I assumed X" after the fact
+- ❌ Proceed on a large change when the scope is unclear
+
+## Example
+
+**User:** "Update the config"
+
+**Wrong:** Immediately edit `config.js` assuming that's the right file and the right change.
+
+**Right:** Ask — which config file? What should change? What's the expected behaviour after the change?
